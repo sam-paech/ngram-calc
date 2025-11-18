@@ -1,0 +1,6 @@
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pyc
+gutenberg_ngrams
+__pycache__

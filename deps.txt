@@ -1,0 +1,4 @@
+pip install nltk ebooklib lxml striprtf py7zr rarfile mobi pdfminer.six
+# If you don't have the NLTK stopwords downloaded yet:
+python -c "import nltk; nltk.download('stopwords')"
+# rarfile may need unrar/bsdtar in PATH on some systems.
